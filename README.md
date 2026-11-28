@@ -1,6 +1,7 @@
 # 云帆出海SCRM 全平台社媒翻译 外贸必备工具
 # WhatsApp消息自动翻译 外贸必备工具云帆出海SCRM
-
+# 云帆出海SCRM全平台社媒翻译 外贸必备工具  永久免费试用
+访问 [云帆出海SCRM官网](https://www.yunfanweb.com) 获取最新功能。
 在 WhatsApp、Line、Telegram、Zalo、TikTok、Discord、Messenger、Instagram、X、Snapchat、Signal 中深度集成实时自动翻译功能，输入框可直接使用中文发送消息，对方将自动收到对应的本地语言内容。聊天记录中的任何语言消息也会实时翻译为中文，让跨语言沟通更加高效顺畅。
 <p align="center">
   <img src="https://github.com/chuangke8/yunfanscrm/blob/main/cs.png" />
